@@ -12,3 +12,12 @@
 
 # Scratch / experiments (untracked)
 .scratch/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
